@@ -260,3 +260,12 @@ h1{position:absolute;top:calc(100% - var(--u)*52.1);left:calc(var(--u)*2.6);righ
   .tablet{--w:29vw;--px:17vw;bottom:32vw}.tower{--w:16vw;--px:36vw;bottom:19vw}.jewels{--w:22vw;--px:58vw;bottom:19vw}.cake{--w:26vw;--px:82vw;bottom:32vw}
   .disco{--w:19vw;--px:15vw;bottom:auto;top:0}.disco .thing{clip-path:inset(0 -20px -20px)}.disco .tag{bottom:-7px}
 }
+
+/* ================= dark screens ================= */
+.s[data-s=dance]{--c:#12224a;--ink:var(--white);--c-3d2546:var(--white);color:var(--white);--c-b394f2:#6b9bd3;--c-ffab85:#8fb6e3}
+.s[data-s=dance] .beams path{opacity:.2}
+.s[data-s=rsvp]{--c:#24498a}
+.s[data-s=rsvp] .setting>.art{--c-b394f2:#a3c5ea;--c-85b9f5:#dfeaf7;--c-ff9fbd:#a3c5ea}
+footer{background:#24498a;color:var(--white)}
+.s[data-s=dance] #t1 text{fill:#12224a}
+.s::before{background-image:radial-gradient(circle at 28px 29px,var(--c) 26.5px,transparent 27px);clip-path:inset(2px 0 0)}
