@@ -268,4 +268,4 @@ h1{position:absolute;top:calc(100% - var(--u)*52.1);left:calc(var(--u)*2.6);righ
 .s[data-s=rsvp] .setting>.art{--c-b394f2:#a3c5ea;--c-85b9f5:#dfeaf7;--c-ff9fbd:#a3c5ea}
 footer{background:#24498a;color:var(--white)}
 .s[data-s=dance] #t1 text{fill:#12224a}
-.s::before{background-image:radial-gradient(circle at 28px 29px,var(--c) 26.5px,transparent 27px);clip-path:inset(2px 0 0)}
+.s::before{height:32px;background:radial-gradient(circle at 28px 28px,var(--c) 27px,transparent 27.6px) 0 0/56px 40px repeat-x,linear-gradient(var(--c) 0 0) 0 100%/100% 4px no-repeat;clip-path:inset(1px 0 0)}
